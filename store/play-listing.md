@@ -21,6 +21,7 @@ Tap today's total, type what you ate, done. There is no account to create, no ad
 
 WHAT IT DOES
 • Quick add: tap the daily number, type the calories and an optional label
+• Log any saved food in one tap with the + in My Foods
 • One daily target, or different targets on different days such as training or work days
 • Frequent foods fill in from what you log, and usual meals that fit what you have left are suggested
 • Search your own foods and a built-in UK food database
@@ -44,8 +45,8 @@ Calorie counts, trends and goal dates are estimates, not medical advice.
 
 **Category:** Health & Fitness
 **Contact email:** contact@paxiimus.com
-**Website:** https://caligula.paxiimus.com
-**Privacy policy URL:** https://caligula.paxiimus.com/#privacy
+**Website:** https://caligulaprivacy.paxiimus.com
+**Privacy policy URL:** https://caligulaprivacy.paxiimus.com/#privacy
 
 **Release notes, 1.0.0** (500):
 
@@ -57,7 +58,7 @@ First release. Count calories offline, track weight to an estimated goal date, a
 
 | Form | Answer |
 | --- | --- |
-| Privacy policy | https://caligula.paxiimus.com/#privacy |
+| Privacy policy | https://caligulaprivacy.paxiimus.com/#privacy |
 | App access | All functionality is available without special access |
 | Ads | No, the app does not contain ads |
 | Content rating (IARC) | Category: all other app types. Answer no to violence, sexual content, language, controlled substances, gambling, user interaction or sharing, location sharing and digital purchases |

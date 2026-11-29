@@ -2,7 +2,7 @@
 
 An offline calorie counter for Android and iOS. Tap plus, type a number, see the day's total. No accounts, no ads, no analytics, no AI, and no network requests: the Android release ships without the internet permission.
 
-Privacy policy and terms: https://caligula.paxiimus.com
+Privacy policy and terms: https://caligulaprivacy.paxiimus.com
 
 ## Features
 
@@ -73,7 +73,7 @@ Contains public sector information licensed under the Open Government Licence v3
 
 ## Privacy site
 
-`docs/` holds the privacy and terms page. To serve it at caligula.paxiimus.com, go to GitHub, Settings, Pages, and choose **Deploy from a branch** with `main` and `/docs`. Then add a DNS record: `CNAME caligula → paxiimus.github.io`.
+`docs/` holds the privacy and terms page, served by Cloudflare Pages at caligulaprivacy.paxiimus.com. In Cloudflare, go to Workers & Pages, Create, Pages, connect the repo, leave the build command empty and set the output directory to `docs`. Then add the custom domain `caligulaprivacy.paxiimus.com` under the project's Custom domains. (Or upload the `docs` folder directly with `npx wrangler pages deploy docs`.)
 
 ## Licence
 

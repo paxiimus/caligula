@@ -125,7 +125,7 @@ export default function SettingsScreen() {
       <Card>
         <T muted size={14}>This app makes no network requests and collects nothing. Your data stays on this phone.</T>
         <T muted size={14}>Calorie counts, trends and goal dates are estimates, not medical advice.</T>
-        <T muted size={14}>Privacy and terms: caligula.paxiimus.com</T>
+        <T muted size={14}>Privacy and terms: caligulaprivacy.paxiimus.com</T>
         <T muted size={14}>Open source under the MIT licence.</T>
         <T muted size={14}>Food data: contains public sector information licensed under the Open Government Licence v3.0.</T>
         <T muted size={14}>Fonts: Italiana, Gloock and Instrument Sans, under the SIL Open Font License.</T>
