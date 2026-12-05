@@ -2,6 +2,8 @@
 
 An offline calorie counter for Android and iOS. Tap plus, type a number, see the day's total. No accounts, no ads, no analytics, no AI, and no network requests: the Android release ships without the internet permission.
 
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.paxiimus.caligula)
+
 Privacy policy and terms: https://caligulaprivacy.paxiimus.com
 
 ## Features
@@ -32,9 +34,6 @@ npm test               # logic tests (node:test via tsx)
 npm run check:network  # fails if fetch, XMLHttpRequest or WebSocket appear in app code
 ```
 
-## Release
-
-See [RELEASE.md](RELEASE.md) for the full build-and-submit checklist, and [store/play-listing.md](store/play-listing.md) for the Play listing text and form answers.
 
 ## Build for Android
 

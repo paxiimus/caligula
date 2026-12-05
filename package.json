@@ -16,7 +16,9 @@
     "build:aab": "eas build -p android --profile production",
     "submit:internal": "eas submit -p android --profile production --latest",
     "submit:closed": "eas submit -p android --profile closed --latest",
-    "submit:store": "eas submit -p android --profile store --latest"
+    "submit:store": "eas submit -p android --profile store --latest",
+    "build:ios": "eas build -p ios --profile production",
+    "submit:ios": "eas submit -p ios --profile production --latest"
   },
   "dependencies": {
     "expo": "~54.0.0",

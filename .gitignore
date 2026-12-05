@@ -69,6 +69,7 @@ caligula-*.json
 *.db-wal
 *.sqlite
 *.sqlite3
+app-store-checklist.md
 
 # Source spreadsheets (CoFID is downloaded from GOV.UK; only src/data/foods.json is committed)
 *.xlsx
@@ -92,4 +93,4 @@ Thumbs.db
 RELEASE.md
 release.md
 eslint.json
-
+store-listing.md
