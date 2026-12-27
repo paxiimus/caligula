@@ -13,7 +13,7 @@
   "submit": {
     "production": {
       "android": { "track": "internal", "releaseStatus": "draft" },
-      "ios": { "ascAppId": "PASTE_APP_STORE_CONNECT_APP_ID" }
+      "ios": { "ascAppId": "6843406760" }
     },
     "closed": {
       "android": { "track": "alpha", "releaseStatus": "completed" }
